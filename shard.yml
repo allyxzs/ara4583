@@ -1,0 +1,10 @@
+name: ara4583
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Treasure Hunt Guide — Interactive treasure hunt guide with educational guidance, myths and truths and FAQs (ARA 4583, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4583:
+    main: src/main.cr
