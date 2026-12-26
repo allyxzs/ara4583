@@ -1,0 +1,33 @@
+{
+ "n": 4583,
+ "name": "Treasure Hunt Guide",
+ "function": "Interactive treasure hunt guide with educational guidance, myths and truths and FAQs",
+ "palette": "#118ab2",
+ "layout": "rail",
+ "port": 45830,
+ "defaults": [
+  24.0,
+  6.0,
+  1.0,
+  7.0
+ ],
+ "result": [
+  18.0,
+  2.57,
+  13.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (treasure hunts)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 30 q18 -10 36 0 q18 10 36 0 V92 q-18 -10 -36 0 q-18 10 -36 0 Z\" fill=\"none\" stroke=\"#118ab2\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M60 30 V92\" stroke=\"#118ab2\" stroke-width=\"4\"/><path d=\"M34 44 q10 14 22 12\" fill=\"none\" stroke=\"#118ab2\" stroke-width=\"4\" stroke-dasharray=\"2 7\" stroke-linecap=\"round\"/><path d=\"M74 58 l14 14 M88 58 L74 72\" stroke=\"#118ab2\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
